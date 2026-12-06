@@ -20,6 +20,12 @@ I own production releases end to end: signing, versioning, staged rollout, and i
 
 ### AI systems
 
+How I work with AI agents:
+
+> My current strategy is to not read any of the code written by my agents. That's the only way I can take advantage of their productivity. What I do instead is to surround the agents with extreme constraints. Unit tests, gherkin tests, QA procedures, quality metrics, mutation testing, test coverage, and a plethora of others. In the end, I have very high confidence in the code they produce because they've had to run the gauntlet of all of my constraints and tests.
+>
+> — Robert C. Martin (Uncle Bob), author of *Clean Code*
+
 Three personal projects drive most of what I have learned recently.
 
 **Farcall** runs AI coding agents (Claude Code, Codex) on your computer and lets you drive them from your phone: chat, watch replies stream, approve every command before it runs. A Dart service on Mac, Windows and Linux, a Flutter Android app, and Tailscale built into both sides, so no VPN app and no server in between. It talks to Claude Code over its stream-json protocol, including the hidden approval channel. 14 public releases since October 2026; colleagues run it on macOS and Ubuntu. [farcall.app](https://farcall.app) · [Download and docs](https://github.com/eamon831/farcall-releases).
